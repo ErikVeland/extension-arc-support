@@ -18,7 +18,7 @@ function download(url, outpath, callback) {
         }
       });
     });
-};
+}
 
 try {
   fs.mkdirSync('dl');

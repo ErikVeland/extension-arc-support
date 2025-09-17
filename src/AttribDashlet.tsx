@@ -17,7 +17,7 @@ class AttribDashlet extends PureComponentEx<{}, {}> {
         className='dashlet-arcsupport'
       >
         <div>{t('Shared with kind permission by {{author}}',
-              { replace: { author: 'FluffyQuack' }})}</div>
+                { replace: { author: 'FluffyQuack' }})}</div>
         <hr/>
         <div>
           {t('Official Release Thread: ')}

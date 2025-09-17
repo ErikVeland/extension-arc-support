@@ -42,7 +42,7 @@ class ARCHandler implements types.IArchiveHandler {
 
 function createARCHandler(api: types.IExtensionApi, fileName: string,
                           options: types.IArchiveOptions): Promise<types.IArchiveHandler> {
-                            log('info', 'createARCHandler');
+  log('info', 'createARCHandler');
   return Promise.resolve(new ARCHandler(api, fileName, options));
 }
 
